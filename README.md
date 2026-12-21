@@ -2,7 +2,7 @@
   <h1>Hey, I'm AllureLove98 👋</h1>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=760&lines=Software+Development;Self-hosted+Infrastructure;Automation+%26+Cloud+Services" alt="Typing SVG" />
   <p>Building useful software, automating workflows, and exploring cloud and self-hosted infrastructure.</p>
-  <p>[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)</p>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img alt="License: MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red.svg"></a>
   <p>
     <a href="https://github.com/AllureLove98">GitHub Profile</a>
     &nbsp;·&nbsp;
@@ -89,7 +89,7 @@ I'm interested in software development, backend services, networking, cloud plat
 
 <div align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=AllureLove98&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="GitHub profile trophies" />
+    <img src="https://gitshine.com/trophy?username=AllureLove98&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="GitHub profile trophies" />
   </a>
 </div>
 
