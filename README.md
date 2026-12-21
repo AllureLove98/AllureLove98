@@ -2,6 +2,7 @@
   <h1>Hey, I'm AllureLove98 👋</h1>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=760&lines=Software+Development;Self-hosted+Infrastructure;Automation+%26+Cloud+Services" alt="Typing SVG" />
   <p>Building useful software, automating workflows, and exploring cloud and self-hosted infrastructure.</p>
+  <p>[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)</p>
   <p>
     <a href="https://github.com/AllureLove98">GitHub Profile</a>
     &nbsp;·&nbsp;
@@ -115,14 +116,6 @@ I'm interested in software development, backend services, networking, cloud plat
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AllureLove98&custom_title=Recent%20GitHub%20Activity&days=31&bg_color=0D1117&color=C9D1D9&title_color=58A6FF&line=58A6FF&point=1F6FEB&area=true&area_color=1F6FEB&hide_border=true&radius=8&height=300" alt="Recent GitHub activity graph" />
   </a>
 </div>
-
-## Noteworthy Repository
-
-### [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)
-
-[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
-
-A community license project built around MIT-style permissions with an explicit exclusion for Anthropic, PBC, and reserved text-and-data-mining rights. The project describes MITNC-1.0 as **source-available**, not OSI-approved open-source software. This is an external repository maintained by [The Shop](https://github.com/the-shop).
 
 ## Contact
 
